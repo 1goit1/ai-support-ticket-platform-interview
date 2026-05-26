@@ -1,0 +1,152 @@
+[
+  {
+    "question": "Young 能用于户外吗？",
+    "expected_keywords": ["不建议", "户外", "室内"],
+    "resolved": true
+  },
+  {
+    "question": "Young 支持 5GHz Wi-Fi 吗？",
+    "expected_keywords": ["2.4GHz", "5GHz", "不支持"],
+    "resolved": true
+  },
+  {
+    "question": "Young 配网失败怎么办？",
+    "expected_keywords": ["Wi-Fi", "密码", "重置"],
+    "resolved": true
+  },
+  {
+    "question": "App 显示 Young 离线应该怎么处理？",
+    "expected_keywords": ["离线", "路由器", "重置"],
+    "resolved": true
+  },
+  {
+    "question": "没有 Wi-Fi 的时候 Young 还能清扫吗？",
+    "expected_keywords": ["基础清扫", "按键", "App"],
+    "resolved": true
+  },
+  {
+    "question": "第一次使用 Young 为什么要先建图？",
+    "expected_keywords": ["建图", "房间", "禁区"],
+    "resolved": true
+  },
+  {
+    "question": "Young 漏扫一个房间是什么原因？",
+    "expected_keywords": ["房门", "门槛", "禁区"],
+    "resolved": true
+  },
+  {
+    "question": "Young 地图错乱了怎么办？",
+    "expected_keywords": ["充电座", "重新建图", "地图"],
+    "resolved": true
+  },
+  {
+    "question": "Young 找不到充电座怎么办？",
+    "expected_keywords": ["充电座", "传感器", "回充"],
+    "resolved": true
+  },
+  {
+    "question": "Young 无法充电怎么排查？",
+    "expected_keywords": ["触点", "插座", "充电座"],
+    "resolved": true
+  },
+  {
+    "question": "Young 清扫一半就回充正常吗？",
+    "expected_keywords": ["电量", "回充", "断点续扫"],
+    "resolved": true
+  },
+  {
+    "question": "Young 吸力变弱怎么办？",
+    "expected_keywords": ["尘盒", "滤网", "主刷"],
+    "resolved": true
+  },
+  {
+    "question": "Young 边角扫不干净怎么办？",
+    "expected_keywords": ["边刷", "沿边", "清扫"],
+    "resolved": true
+  },
+  {
+    "question": "Young 清扫时噪音突然变大怎么办？",
+    "expected_keywords": ["主刷", "边刷", "异物"],
+    "resolved": true
+  },
+  {
+    "question": "宠物家庭怎么维护 Young？",
+    "expected_keywords": ["宠物", "毛发", "主刷"],
+    "resolved": true
+  },
+  {
+    "question": "Young 可以清理长毛地毯吗？",
+    "expected_keywords": ["不建议", "长毛地毯", "禁区"],
+    "resolved": true
+  },
+  {
+    "question": "Young 拖地不出水怎么办？",
+    "expected_keywords": ["水箱", "出水口", "拖布"],
+    "resolved": true
+  },
+  {
+    "question": "Young 拖地水量太大怎么办？",
+    "expected_keywords": ["水量", "App", "拖布"],
+    "resolved": true
+  },
+  {
+    "question": "拖地时 Young 会避开地毯吗？",
+    "expected_keywords": ["禁拖区", "地毯", "拖地"],
+    "resolved": true
+  },
+  {
+    "question": "Young 拖布有异味怎么办？",
+    "expected_keywords": ["拖布", "清洗", "晾干"],
+    "resolved": true
+  },
+  {
+    "question": "Young 提示尘盒未安装怎么办？",
+    "expected_keywords": ["尘盒", "卡扣", "传感器"],
+    "resolved": true
+  },
+  {
+    "question": "Young 主刷卡住怎么办？",
+    "expected_keywords": ["主刷", "毛发", "清理"],
+    "resolved": true
+  },
+  {
+    "question": "Young 边刷异常怎么办？",
+    "expected_keywords": ["边刷", "螺丝", "更换"],
+    "resolved": true
+  },
+  {
+    "question": "Young 悬崖传感器异常怎么处理？",
+    "expected_keywords": ["悬崖传感器", "擦拭", "深色"],
+    "resolved": true
+  },
+  {
+    "question": "Young 主机保修多久？",
+    "expected_keywords": ["主机", "12 个月", "保修"],
+    "resolved": true
+  },
+  {
+    "question": "Young 电池保修多久？",
+    "expected_keywords": ["电池", "6 个月", "保修"],
+    "resolved": true
+  },
+  {
+    "question": "Young 使用非官方清洁液坏了能免费保修吗？",
+    "expected_keywords": ["非官方", "清洁液", "不属于"],
+    "resolved": true
+  },
+  {
+    "question": "Young 进水后应该怎么办？",
+    "expected_keywords": ["进水", "停止使用", "工单"],
+    "resolved": false
+  },
+  {
+    "question": "Young 风机有焦味怎么办？",
+    "expected_keywords": ["焦味", "停止使用", "工单"],
+    "resolved": false
+  },
+  {
+    "question": "Young 跌落后轮子不转怎么办？",
+    "expected_keywords": ["跌落", "轮组", "工单"],
+    "resolved": false
+  }
+]

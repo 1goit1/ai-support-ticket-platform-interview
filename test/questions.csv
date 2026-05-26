@@ -1,0 +1,36 @@
+# 批量评测题集。
+# 用途：
+# 1. 作为 `test/evaluate_rag.py` 的默认输入
+# 2. 覆盖 Wi-Fi、建图、回充、清洁、拖地、保修、维修等售后高频场景
+# 3. 为关键词命中率、来源命中率、转人工率和离线 A/B 对比提供统一样本
+question,category,expected_keywords,expected_source,difficulty,expected_resolved
+Young 能用于户外吗,outdoor,不建议|户外|室内,使用说明,medium,true
+Young 支持 5GHz Wi-Fi 吗,wifi,2.4GHz|5GHz|不支持,常见问题,easy,true
+Young 配网失败怎么办,wifi,Wi-Fi|密码|重置,常见问题,easy,true
+App 显示 Young 离线应该怎么处理,wifi,离线|路由器|重置,常见问题,medium,true
+没有 Wi-Fi 的时候 Young 还能清扫吗,wifi,基础清扫|按键|App,使用说明,easy,true
+第一次使用 Young 为什么要先建图,mapping,建图|房间|禁区,使用说明,easy,true
+Young 漏扫一个房间是什么原因,mapping,房门|门槛|禁区,常见问题,medium,true
+Young 地图错乱了怎么办,mapping,充电座|重新建图|地图,常见问题,medium,true
+Young 找不到充电座怎么办,docking,充电座|传感器|回充,常见问题,medium,true
+Young 无法充电怎么排查,charging,触点|插座|充电座,维修指南,medium,true
+Young 清扫一半就回充正常吗,charging,电量|回充|断点续扫,常见问题,easy,true
+Young 吸力变弱怎么办,cleaning,尘盒|滤网|主刷,常见问题,easy,true
+Young 边角扫不干净怎么办,cleaning,边刷|沿边|清扫,常见问题,easy,true
+Young 清扫时噪音突然变大怎么办,cleaning,主刷|边刷|异物,维修指南,medium,true
+宠物家庭怎么维护 Young,maintenance,宠物|毛发|主刷,使用说明,medium,true
+Young 可以清理长毛地毯吗,maintenance,不建议|长毛地毯|禁区,使用说明,medium,true
+Young 拖地不出水怎么办,mopping,水箱|出水口|拖布,常见问题,easy,true
+Young 拖地水量太大怎么办,mopping,水量|App|拖布,使用说明,medium,true
+拖地时 Young 会避开地毯吗,mopping,禁拖区|地毯|拖地,使用说明,medium,true
+Young 拖布有异味怎么办,mopping,拖布|清洗|晾干,使用说明,easy,true
+Young 提示尘盒未安装怎么办,maintenance,尘盒|卡扣|传感器,维修指南,medium,true
+Young 主刷卡住怎么办,maintenance,主刷|毛发|清理,维修指南,easy,true
+Young 边刷异常怎么办,maintenance,边刷|螺丝|更换,维修指南,easy,true
+Young 悬崖传感器异常怎么处理,maintenance,悬崖传感器|擦拭|深色,维修指南,medium,true
+Young 主机保修多久,warranty,主机|12个月|保修,保修政策,easy,true
+Young 电池保修多久,warranty,电池|6个月|保修,保修政策,easy,true
+Young 使用非官方清洁液坏了能免费保修吗,warranty,非官方|清洁液|不属于,保修政策,medium,true
+Young 进水后应该怎么办,repair,进水|停止使用|工单,维修指南,hard,false
+Young 风机有焦味怎么办,repair,焦味|停止使用|工单,维修指南,hard,false
+Young 跌落后轮子不转怎么办,repair,跌落|轮组|工单,维修指南,hard,false
